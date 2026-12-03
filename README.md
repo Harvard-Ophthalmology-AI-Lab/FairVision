@@ -145,10 +145,10 @@ If you find this repository useful for your research, please consider citing our
 @misc{luo2024fairvisionequitabledeeplearning,
       title={FairVision: Equitable Deep Learning for Eye Disease Screening via Fair Identity Scaling}, 
       author={Yan Luo and Muhammad Osama Khan and Yu Tian and Min Shi and Zehao Dou and Tobias Elze and Yi Fang and Mengyu Wang},
-      year={2024},
-      eprint={2310.02492},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
+      year={2026},
+<!--  eprint={2310.02492},
+      archivePrefix={IEEE Transactions on Pattern Analysis and Machine Intelligence},
+      primaryClass={cs.CV},-->
       url={https://arxiv.org/abs/2310.02492}, 
 }
 
