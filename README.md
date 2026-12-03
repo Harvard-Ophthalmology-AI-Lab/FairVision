@@ -142,13 +142,11 @@ To run the experiments on the tasks of DR and Glaucoma detection, you can edit t
 If you find this repository useful for your research, please consider citing our [paper](https://arxiv.org/pdf/2310.02492):
 
 ```bibtex
-@misc{luo2024fairvisionequitabledeeplearning,
+@misc{luo2026fairvisionequitabledeeplearning,
       title={FairVision: Equitable Deep Learning for Eye Disease Screening via Fair Identity Scaling}, 
       author={Yan Luo and Muhammad Osama Khan and Yu Tian and Min Shi and Zehao Dou and Tobias Elze and Yi Fang and Mengyu Wang},
       year={2026},
-<!--  eprint={2310.02492},
       archivePrefix={IEEE Transactions on Pattern Analysis and Machine Intelligence},
-      primaryClass={cs.CV},-->
       url={https://arxiv.org/abs/2310.02492}, 
 }
 
